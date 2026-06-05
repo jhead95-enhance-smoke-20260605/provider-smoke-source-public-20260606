@@ -7,13 +7,17 @@ function App() {
     <main className="shell">
       <section className="panel">
         <p className="eyebrow">Enhance provider smoke</p>
-        <h1>Vite SPA fixture</h1>
+        <h1>Vite pnpm fixture</h1>
         <p className="copy">
-          This private disposable app verifies Git provider setup, command detection, preview loading, and HMR.
+          This private disposable branch verifies pnpm lockfile detection, command detection, preview loading, and HMR.
         </p>
         <div className="status-row">
           <span>Provider</span>
           <strong>GitHub</strong>
+        </div>
+        <div className="status-row">
+          <span>Branch</span>
+          <strong>smoke-vite-pnpm</strong>
         </div>
       </section>
     </main>
